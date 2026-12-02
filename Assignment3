@@ -8,4 +8,4 @@ a = int(input("Enter first side: "))
 b = int(input("Enter second side: "))
 c = int(input("Enter third side: "))
 
-print(right_triangle(a, b, c))
+print(right_triangle(a, b, c)) 
